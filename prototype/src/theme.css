@@ -1,0 +1,107 @@
+/* ════════════════════════════════════════════════════════════════════════════
+   THEME — die EINE Datei für die visuelle Richtung des Prototyps.
+   Pro Challenge neu setzen: Farben (OKLCH), Radius, Schriftrollen.
+   Schriften selbst werden in src/fonts.ts importiert (Katalog: harness/fonts.md).
+
+   Der Stand unten ist bewusst ein NEUTRALER Platzhalter — kein Design.
+   Niemals so in die Präsentation gehen: zuerst Richtung aus dem Brief ableiten.
+
+   Kontrast-Pflicht (WCAG AA): foreground/background ≥ 4.5:1,
+   primary-foreground/primary ≥ 4.5:1, muted-foreground/background ≥ 4.5:1.
+   Faustregel OKLCH: Text auf hellem Grund L ≤ 0.50, auf dunklem Grund L ≥ 0.75.
+   ════════════════════════════════════════════════════════════════════════════ */
+
+:root {
+  /* Schriftrollen — Familiennamen exakt wie in harness/fonts.md.
+     h1–h4 nutzen automatisch --font-display. Kleine Abschnittstitel mit der Klasse `font-sans` zurückstellen,
+     wenn die Display-Schrift in kleiner Größe nicht trägt. */
+  /* Klartext: ruhig, deutlich, ehrlich. Warmes Papier, Tinte, ein Signal (Bernstein) nur für Unsicherheit. */
+  --font-body: "Atkinson Hyperlegible Next Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-body);
+  --font-code: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+
+  --radius: 0.75rem;
+
+  --background: oklch(0.975 0.008 85);
+  --foreground: oklch(0.2 0.02 255);
+  --card: oklch(0.995 0.004 85);
+  --card-foreground: oklch(0.2 0.02 255);
+  --popover: oklch(0.995 0.004 85);
+  --popover-foreground: oklch(0.2 0.02 255);
+  --primary: oklch(0.36 0.09 240);
+  --primary-foreground: oklch(0.985 0.005 85);
+  --secondary: oklch(0.945 0.012 85);
+  --secondary-foreground: oklch(0.25 0.02 255);
+  --muted: oklch(0.945 0.012 85);
+  --muted-foreground: oklch(0.44 0.02 255);
+  --accent: oklch(0.935 0.015 85);
+  --accent-foreground: oklch(0.25 0.02 255);
+  --destructive: oklch(0.52 0.21 27);
+  --destructive-foreground: oklch(0.985 0 0);
+  --success: oklch(0.47 0.13 150);
+  --success-foreground: oklch(0.985 0 0);
+  --warning: oklch(0.78 0.15 75);
+  --warning-foreground: oklch(0.25 0.05 75);
+  --info: oklch(0.48 0.15 250);
+  --info-foreground: oklch(0.985 0 0);
+  --border: oklch(0.885 0.012 85);
+  --input: oklch(0.8 0.015 85);
+  --ring: oklch(0.5 0.09 240);
+  --chart-1: oklch(0.55 0.15 245);
+  --chart-2: oklch(0.65 0.14 165);
+  --chart-3: oklch(0.72 0.15 75);
+  --chart-4: oklch(0.6 0.19 25);
+  --chart-5: oklch(0.55 0.17 300);
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.18 0 0);
+  --sidebar-primary: oklch(0.21 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.955 0 0);
+  --sidebar-accent-foreground: oklch(0.21 0 0);
+  --sidebar-border: oklch(0.915 0 0);
+  --sidebar-ring: oklch(0.55 0 0);
+  --surface: oklch(0.955 0.01 85);
+  --surface-foreground: var(--foreground);
+  --selection: oklch(0.36 0.09 240);
+  --selection-foreground: oklch(0.985 0.005 85);
+}
+
+.dark {
+  --background: oklch(0.155 0 0);
+  --foreground: oklch(0.97 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.97 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.97 0 0);
+  --primary: oklch(0.93 0 0);
+  --primary-foreground: oklch(0.2 0 0);
+  --secondary: oklch(0.27 0 0);
+  --secondary-foreground: oklch(0.97 0 0);
+  --muted: oklch(0.27 0 0);
+  --muted-foreground: oklch(0.74 0 0);
+  --accent: oklch(0.32 0 0);
+  --accent-foreground: oklch(0.97 0 0);
+  --destructive: oklch(0.7 0.19 22);
+  --destructive-foreground: oklch(0.16 0 0);
+  --success: oklch(0.74 0.16 152);
+  --success-foreground: oklch(0.16 0 0);
+  --warning: oklch(0.82 0.15 80);
+  --warning-foreground: oklch(0.2 0.04 80);
+  --info: oklch(0.72 0.14 240);
+  --info-foreground: oklch(0.16 0 0);
+  --border: oklch(1 0 0 / 12%);
+  --input: oklch(1 0 0 / 18%);
+  --ring: oklch(0.6 0 0);
+  --sidebar: oklch(0.19 0 0);
+  --sidebar-foreground: oklch(0.97 0 0);
+  --sidebar-primary: oklch(0.93 0 0);
+  --sidebar-primary-foreground: oklch(0.2 0 0);
+  --sidebar-accent: oklch(0.27 0 0);
+  --sidebar-accent-foreground: oklch(0.97 0 0);
+  --sidebar-border: oklch(1 0 0 / 12%);
+  --sidebar-ring: oklch(0.6 0 0);
+  --surface: oklch(0.2 0 0);
+  --surface-foreground: oklch(0.74 0 0);
+  --selection: oklch(0.93 0 0);
+  --selection-foreground: oklch(0.2 0 0);
+}

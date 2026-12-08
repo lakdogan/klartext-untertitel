@@ -1,0 +1,11 @@
+/* Nur was vom Theme (src/theme.css) abweicht. Reines CSS, keine Tailwind-Direktiven. Werte in OKLCH.
+   Der Block gilt für den Screen und für alles, was sich darüber öffnet (Dialog, Drawer, Toast). */
+.variant-vorlage {
+  /* --font-display: "Fraunces Variable", serif; */
+  /* --font-body: "Figtree Variable", sans-serif; */
+  /* --radius: 0.25rem; */
+  /* --background: oklch(0.98 0.01 90); */
+  /* --foreground: oklch(0.2 0.02 260); */
+  /* --primary: oklch(0.45 0.16 260); */
+  /* --primary-foreground: oklch(0.99 0 0); */
+}

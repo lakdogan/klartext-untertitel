@@ -1,0 +1,12 @@
+.variant-spuren {
+  --radius: 0.25rem;
+  --background: oklch(0.97 0.005 235);
+  --foreground: oklch(0.2 0.02 240);
+  --card: oklch(0.995 0.002 235);
+  --card-foreground: oklch(0.2 0.02 240);
+  --border: oklch(0.82 0.01 235);
+  --muted: oklch(0.94 0.008 235);
+  --muted-foreground: oklch(0.42 0.02 240);
+  --primary: oklch(0.38 0.06 205);
+  --primary-foreground: oklch(0.98 0.005 205);
+}

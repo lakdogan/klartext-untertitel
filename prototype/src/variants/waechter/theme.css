@@ -1,0 +1,25 @@
+/* Wächter: dunkler Besprechungsraum. Tintenblau, Papierweiß, Bernstein nur für Unsicherheit, Grün für bestätigt. */
+.variant-waechter {
+  --radius: 0.75rem;
+  --background: oklch(0.17 0.03 255);
+  --foreground: oklch(0.96 0.01 90);
+  --card: oklch(0.22 0.035 255);
+  --card-foreground: oklch(0.96 0.01 90);
+  --popover: oklch(0.22 0.035 255);
+  --popover-foreground: oklch(0.96 0.01 90);
+  --primary: oklch(0.93 0.02 90);
+  --primary-foreground: oklch(0.2 0.03 255);
+  --secondary: oklch(0.28 0.035 255);
+  --secondary-foreground: oklch(0.96 0.01 90);
+  --muted: oklch(0.25 0.03 255);
+  --muted-foreground: oklch(0.76 0.02 255);
+  --accent: oklch(0.3 0.04 255);
+  --accent-foreground: oklch(0.96 0.01 90);
+  --border: oklch(0.36 0.035 255);
+  --input: oklch(0.4 0.035 255);
+  --ring: oklch(0.82 0.14 80);
+  --warning: oklch(0.82 0.15 80);
+  --warning-foreground: oklch(0.22 0.04 70);
+  --success: oklch(0.78 0.14 155);
+  --success-foreground: oklch(0.2 0.04 155);
+}
